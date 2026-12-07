@@ -10,99 +10,195 @@
 <img src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20PROJECTS-ff2bd6?style=for-the-badge&labelColor=0d0221" />
 <img src="https://komarev.com/ghpvc/?username=Shakir788&label=PROFILE+VIEWS&style=for-the-badge&color=7b2ff7&labelColor=0d0221" />
 
-</div>
-
-## Connect with me
+<br/><br/>
 
 <a href="mailto:salmanim281@gmail.com"><img src="https://img.shields.io/badge/EMAIL-salmanim281@gmail.com-00f0ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0221" /></a>
 <a href="https://www.linkedin.com/in/mohammad-shakir-salmani-145a853b0"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-7b2ff7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0221" /></a>
-<a href="https://github.com/Shakir788"><img src="https://img.shields.io/badge/GITHUB-Shakir788-ff2bd6?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0221" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:7b2ff7,100:ff2bd6&height=3&section=header" width="100%" />
+<br/><br/>
 
-## About me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c8ff,50:7b2ff7,100:ff2bd6&height=60&section=header&text=ABOUT%20ME&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" />
 
-<img align="right" width="160" src="https://avatars.githubusercontent.com/u/188193034?v=4" />
+</div>
+
+<img align="right" width="150" src="https://avatars.githubusercontent.com/u/188193034?v=4" />
 
 - Independent **Full Stack Developer and Graphic Designer**, 4+ years of experience
 - I build ERP platforms, SaaS products and e-commerce websites for real businesses
-- Design and code from one person: UI/UX, branding, database, backend and deployment
+- Design and code from one person: UI/UX, branding, database, backend, deployment
 - Three.js and 3D web: custom shaders, GSAP animation, browser walkthroughs
 - Flutter and PWA apps for mobile and field teams
-- Currently building: **SPE ERP**, **Amina Academy** and a 3D house walkthrough
 - Open to freelance projects and long-term collaborations
-- Reach me: [salmanim281@gmail.com](mailto:salmanim281@gmail.com)
 
 <br clear="right"/>
 
-## Tech stack
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c8ff,50:7b2ff7,100:ff2bd6&height=60&section=header&text=TECH%20STACK&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" />
 
 <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,prisma,postgres,supabase,python,flutter,threejs,figma,git,vercel&theme=dark&perline=7" />
 
-</div>
+<br/><br/>
 
-<sub>
-<b>Frontend</b> Next.js, React, TypeScript, Tailwind CSS, GSAP &nbsp;|&nbsp; <b>Backend</b> Node.js, Prisma, PostgreSQL, Supabase, NextAuth<br/>
-<b>3D and Mobile</b> Three.js, GLSL, Flutter, Capacitor, PWA &nbsp;|&nbsp; <b>AI and Tools</b> Gemini, OpenRouter, Python, Figma, Git
-</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c8ff,50:7b2ff7,100:ff2bd6&height=60&section=header&text=FEATURED%20PROJECTS&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:7b2ff7,100:ff2bd6&height=3&section=header" width="100%" />
+<br/>
 
-## Featured projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:3a0ca3,100:00c8ff&height=120&section=header&text=SPE%20ERP%20PLATFORM&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=Multi%20tenant%20ERP%20and%20SaaS%20for%20pharma%20distribution&descAlignY=66&descSize=13&descColor=e9d8ff" width="100%" />
 
-### SPE ERP Platform
-Multi-tenant ERP and SaaS for the Moroccan pharma, cosmetics and distribution market.
-- Inventory and batches with colour-coded expiry tracking
-- Live GPS field-force tracking, routes and missions
-- Moroccan-compliant accounting, payroll and payslips
-- Role-based portals: admin, manager, warehouse, field agent, delivery, pharmacy, accountant
-- Barcode scanning, PDF invoices, PWA and native Android app
+<sub>Serves pharmacies, warehouses, delivery staff, field agents and sales reps from one system.</sub>
 
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` `NextAuth` `Capacitor`
+<br/>
 
-### Amina Fashion Brand
-Luxury abaya storefront with a video-to-3D hero: a real-time Three.js dress with custom GLSL shaders, GSAP and bloom.
+<img src="https://img.shields.io/badge/Expiry%20Tracking-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Live%20GPS%20Tracking-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Accounting%20and%20Payroll-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Role%20Based%20Portals-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Barcode%20Scanning-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/PDF%20Invoices-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/PWA%20and%20Android%20App-3a0ca3?style=flat-square" />
 
-`Next.js` `Three.js` `GLSL` `GSAP` `Supabase`
+<br/>
 
-### Crono Analytics SaaS
-AI analytics platform for Moroccan content creators, with the Zeno AI caption and hashtag generator and a French, Arabic and English interface.
+<img src="https://img.shields.io/badge/Next.js-0aa8d6?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-0aa8d6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Prisma-0aa8d6?style=flat-square&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-0aa8d6?style=flat-square&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Capacitor-0aa8d6?style=flat-square&logo=capacitor&logoColor=white" />
 
-`Next.js` `Supabase` `OpenRouter` `next-intl`
+<br/><br/><br/>
 
-### Amina Academy
-Trilingual e-learning platform with a 125-lesson accounting course, plus English and Social Media Marketing tracks.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:7b2ff7,100:ff2bd6&height=120&section=header&text=AMINA%20FASHION%20BRAND&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=Luxury%20abaya%20storefront%20with%20a%203D%20hero&descAlignY=66&descSize=13&descColor=e9d8ff" width="100%" />
 
-`Node.js` `EJS` `Vercel`
+<sub>A video that transitions into a real-time Three.js dress, built for international customers.</sub>
 
-### 3D House Walkthrough
-First and third person walkable home in the browser: modelled rooms, hinged doors, animated characters, exterior and pool.
+<br/>
 
-`Three.js` `GLB`
+<img src="https://img.shields.io/badge/Video%20to%203D%20Hero-7b2ff7?style=flat-square" />
+<img src="https://img.shields.io/badge/Custom%20GLSL%20Shaders-7b2ff7?style=flat-square" />
+<img src="https://img.shields.io/badge/GSAP%20Animation-7b2ff7?style=flat-square" />
+<img src="https://img.shields.io/badge/Bloom%20Effects-7b2ff7?style=flat-square" />
+<img src="https://img.shields.io/badge/Multi%20Language%20Store-7b2ff7?style=flat-square" />
+<img src="https://img.shields.io/badge/Admin%20Panel-7b2ff7?style=flat-square" />
 
-### Nour App and Hairways Salon
-Flutter wellness app with location-aware adhan and an AI companion (Gemini), and a branded responsive website for a real salon.
+<br/>
 
-`Flutter` `Riverpod` `Gemini` &nbsp;|&nbsp; `Responsive` `Branding`
+<img src="https://img.shields.io/badge/Next.js-d6249f?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Three.js-d6249f?style=flat-square&logo=threedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/GSAP-d6249f?style=flat-square&logo=greensock&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-d6249f?style=flat-square&logo=supabase&logoColor=white" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:7b2ff7,100:ff2bd6&height=3&section=header" width="100%" />
+<br/><br/><br/>
 
-## Stats
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:3a0ca3,100:ff2bd6&height=120&section=header&text=CRONO%20ANALYTICS%20SAAS&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=AI%20analytics%20for%20Moroccan%20content%20creators&descAlignY=66&descSize=13&descColor=e9d8ff" width="100%" />
 
-<div align="center">
+<sub>Creator dashboard with the Zeno AI caption and hashtag generator, in French, Arabic and English.</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Zeno%20AI%20Captions-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Hashtag%20Generator-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Creator%20Dashboard-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Onboarding%20Flow-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Trilingual%20Interface-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Row%20Level%20Security-3a0ca3?style=flat-square" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Next.js-0aa8d6?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind%20CSS-0aa8d6?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Supabase-0aa8d6?style=flat-square&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenRouter-0aa8d6?style=flat-square" />
+
+<br/><br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:00668f,100:00f0ff&height=120&section=header&text=AMINA%20ACADEMY&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=Trilingual%20e-learning%20platform&descAlignY=66&descSize=13&descColor=e9d8ff" width="100%" />
+
+<sub>English, Accounting and Social Media Marketing courses for a Moroccan audience.</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/FR%20EN%20AR%20Curriculum-00668f?style=flat-square" />
+<img src="https://img.shields.io/badge/125%20Lesson%20Accounting%20Course-00668f?style=flat-square" />
+<img src="https://img.shields.io/badge/English%20Course-00668f?style=flat-square" />
+<img src="https://img.shields.io/badge/Social%20Media%20Marketing-00668f?style=flat-square" />
+<img src="https://img.shields.io/badge/Goal%20Based%20Learning-00668f?style=flat-square" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Node.js-7b2ff7?style=flat-square&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/EJS-7b2ff7?style=flat-square" />
+<img src="https://img.shields.io/badge/Vercel-7b2ff7?style=flat-square&logo=vercel&logoColor=white" />
+
+<br/><br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:b5179e,100:00c8ff&height=120&section=header&text=3D%20HOUSE%20WALKTHROUGH&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=A%20walkable%20home%20running%20in%20the%20browser&descAlignY=66&descSize=13&descColor=e9d8ff" width="100%" />
+
+<sub>Modelled rooms, hinged doors, animated characters, an outdoor plot and a pool.</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/First%20Person%20Camera-b5179e?style=flat-square" />
+<img src="https://img.shields.io/badge/Third%20Person%20Camera-b5179e?style=flat-square" />
+<img src="https://img.shields.io/badge/Animated%20Characters-b5179e?style=flat-square" />
+<img src="https://img.shields.io/badge/Hinged%20Doors-b5179e?style=flat-square" />
+<img src="https://img.shields.io/badge/Exterior%20and%20Pool-b5179e?style=flat-square" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Three.js-0aa8d6?style=flat-square&logo=threedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/GLB%20Models-0aa8d6?style=flat-square" />
+<img src="https://img.shields.io/badge/JavaScript-0aa8d6?style=flat-square&logo=javascript&logoColor=white" />
+
+<br/><br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:3a0ca3,100:7b2ff7&height=120&section=header&text=NOUR%20APP&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=Flutter%20wellness%20app%20with%20an%20AI%20companion&descAlignY=66&descSize=13&descColor=e9d8ff" width="100%" />
+
+<sub>Prayer times that adapt to the user's location anywhere in the world.</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Location%20Based%20Adhan-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Quran%20Reader-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Mood%20Tracker-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/Journal-3a0ca3?style=flat-square" />
+<img src="https://img.shields.io/badge/AI%20Voice%20Chat-3a0ca3?style=flat-square" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Flutter-0aa8d6?style=flat-square&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Riverpod-0aa8d6?style=flat-square" />
+<img src="https://img.shields.io/badge/SQLite-0aa8d6?style=flat-square&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-0aa8d6?style=flat-square" />
+
+<br/><br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,50:7b2ff7,100:00f0ff&height=120&section=header&text=HAIRWAYS%20SALON&fontSize=28&fontColor=ffffff&fontAlignY=38&desc=Branded%20website%20for%20a%20real%20business&descAlignY=66&descSize=13&descColor=e9d8ff" width="100%" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Service%20Showcase-7b2ff7?style=flat-square" />
+<img src="https://img.shields.io/badge/Responsive%20Design-7b2ff7?style=flat-square" />
+<img src="https://img.shields.io/badge/Brand%20Identity-7b2ff7?style=flat-square" />
+
+<br/><br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c8ff,50:7b2ff7,100:ff2bd6&height=60&section=header&text=STATS&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" />
 
 <img height="165" src="https://streak-stats.demolab.com/?user=Shakir788&theme=dark&hide_border=true&background=0D0221&ring=00F0FF&fire=FF2BD6&currStreakLabel=00F0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E9D8FF&dates=9AA0C3" />
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shakir788&show_icons=true&hide_border=true&bg_color=0d0221&title_color=00f0ff&icon_color=ff2bd6&text_color=ffffff" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shakir788&layout=compact&hide_border=true&bg_color=0d0221&title_color=00f0ff&text_color=ffffff" />
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shakir788&bg_color=0d0221&color=00f0ff&line=ff2bd6&point=ffffff&area=true&area_color=7b2ff7&hide_border=true" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c8ff,50:7b2ff7,100:ff2bd6&height=60&section=header&text=LET'S%20WORK%20TOGETHER&fontSize=26&fontColor=ffffff&fontAlignY=50" width="100%" />
 
-</div>
+<sub>Have a project in mind? Let's build something exceptional.</sub>
 
-<div align="center">
+<br/><br/>
+
+<a href="mailto:salmanim281@gmail.com"><img src="https://img.shields.io/badge/EMAIL-salmanim281@gmail.com-00f0ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0221" /></a>
+<a href="https://www.linkedin.com/in/mohammad-shakir-salmani-145a853b0"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-7b2ff7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0221" /></a>
+
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c8ff,35:b5179e,70:2d0a5e,100:0d0221&height=130&section=footer" width="100%" />
 
