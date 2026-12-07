@@ -1,212 +1,109 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:15110a,100:3a2c0a&height=300&section=header&text=MOHAMMAD%20SHAKIR&fontSize=56&fontColor=D4AF37&animation=fadeIn&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%C3%97%20GRAPHIC%20DESIGNER&descAlignY=64&descSize=15&descColor=F5E6B3" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,35:2d0a5e,70:b5179e,100:00c8ff&height=280&section=header&text=MOHAMMAD%20SHAKIR&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=FULL%20STACK%20DEVELOPER%20%C3%97%20GRAPHIC%20DESIGNER&descAlignY=62&descSize=15&descColor=e9d8ff" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=19&duration=3200&pause=1200&color=D4AF37&center=true&vCenter=true&width=720&height=45&lines=Premium+digital+systems+for+real+businesses;ERP+%7C+SaaS+%7C+E-commerce+%7C+3D+Web;Engineered+to+scale.+Designed+to+impress." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=17&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&width=720&height=45&lines=ERP+%7C+SAAS+%7C+E-COMMERCE+%7C+3D+WEB;DATA+%7C+AI+%7C+MOBILE+%7C+UI%2FUX;FAST.+SCALABLE.+PREMIUM." alt="typing" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/EXPERIENCE-4%2B%20YEARS-D4AF37?style=for-the-badge&labelColor=0a0a0a" />
-<img src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20PROJECTS-F5E6B3?style=for-the-badge&labelColor=0a0a0a" />
-<img src="https://komarev.com/ghpvc/?username=Shakir788&label=PROFILE+VIEWS&style=for-the-badge&color=3a2c0a&labelColor=0a0a0a" />
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,50:D4AF37,100:0a0a0a&height=2&section=header" width="100%" />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:15110a,100:000000&height=70&section=header&text=ABOUT&fontSize=24&fontColor=D4AF37&fontAlignY=50" width="100%" />
+<img src="https://img.shields.io/badge/EXPERIENCE-4%2B%20YEARS-00f0ff?style=for-the-badge&labelColor=0d0221" />
+<img src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20PROJECTS-ff2bd6?style=for-the-badge&labelColor=0d0221" />
+<img src="https://komarev.com/ghpvc/?username=Shakir788&label=PROFILE+VIEWS&style=for-the-badge&color=7b2ff7&labelColor=0d0221" />
 
 </div>
 
-I am an independent full stack developer and graphic designer with **4+ years of experience**, building software for real businesses. I take on client projects and also build and run my own SaaS and e-commerce products.
+## Connect with me
 
-My work sits where engineering meets design: systems that handle serious business logic, wrapped in interfaces that look and feel premium. From pharma ERP platforms to fashion storefronts with 3D hero sections, I own the whole journey, from idea and UI design to database, backend, deployment and mobile.
+<a href="mailto:salmanim281@gmail.com"><img src="https://img.shields.io/badge/EMAIL-salmanim281@gmail.com-00f0ff?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0221" /></a>
+<a href="https://www.linkedin.com/in/mohammad-shakir-salmani-145a853b0"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-7b2ff7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0221" /></a>
+<a href="https://github.com/Shakir788"><img src="https://img.shields.io/badge/GITHUB-Shakir788-ff2bd6?style=for-the-badge&logo=github&logoColor=white&labelColor=0d0221" /></a>
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:7b2ff7,100:ff2bd6&height=3&section=header" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:15110a,100:000000&height=70&section=header&text=WHAT%20I%20DO&fontSize=24&fontColor=D4AF37&fontAlignY=50" width="100%" />
+## About me
 
-</div>
+<img align="right" width="160" src="https://avatars.githubusercontent.com/u/188193034?v=4" />
 
-**ERP and Business Systems**
-Multi-role platforms with inventory, orders, accounting, payroll, field-team tracking and admin dashboards, built to run daily operations.
+- Independent **Full Stack Developer and Graphic Designer**, 4+ years of experience
+- I build ERP platforms, SaaS products and e-commerce websites for real businesses
+- Design and code from one person: UI/UX, branding, database, backend and deployment
+- Three.js and 3D web: custom shaders, GSAP animation, browser walkthroughs
+- Flutter and PWA apps for mobile and field teams
+- Currently building: **SPE ERP**, **Amina Academy** and a 3D house walkthrough
+- Open to freelance projects and long-term collaborations
+- Reach me: [salmanim281@gmail.com](mailto:salmanim281@gmail.com)
 
-**SaaS Products**
-Multi-tenant architecture, authentication, subscriptions, onboarding flows and analytics, from MVP to production.
+<br clear="right"/>
 
-**E-commerce and Brand Websites**
-Fast, multi-language storefronts with CMS or admin panels, built to convert and to look like the brand they represent.
-
-**3D and Interactive Web**
-Three.js experiences with custom shaders, GSAP animation and post-processing: 3D product heroes and walkthroughs that run in the browser.
-
-**Mobile Apps**
-Flutter apps, plus PWA and Android builds of web platforms, for field teams and everyday users.
-
-**AI-Powered Tools**
-Practical AI features such as caption generators, finance assistants and companions, integrated into real products rather than added as a gimmick.
-
-**Graphic and UI/UX Design**
-Branding, interface design and visual identity, so design and code come from one person with one vision.
+## Tech stack
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:15110a,100:000000&height=70&section=header&text=TECH%20STACK&fontSize=24&fontColor=D4AF37&fontAlignY=50" width="100%" />
 
 <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,prisma,postgres,supabase,python,flutter,threejs,figma,git,vercel&theme=dark&perline=7" />
 
-<br/><br/>
+</div>
 
 <sub>
-<b>Frontend</b> &nbsp; Next.js &middot; React &middot; TypeScript &middot; Tailwind CSS &middot; GSAP<br/>
-<b>Backend</b> &nbsp; Node.js &middot; Prisma &middot; PostgreSQL &middot; Supabase &middot; NextAuth<br/>
-<b>3D and Mobile</b> &nbsp; Three.js &middot; GLSL Shaders &middot; Flutter &middot; Capacitor &middot; PWA<br/>
-<b>AI and Tools</b> &nbsp; Gemini &middot; OpenRouter &middot; Python &middot; Figma &middot; Git &middot; Vercel
+<b>Frontend</b> Next.js, React, TypeScript, Tailwind CSS, GSAP &nbsp;|&nbsp; <b>Backend</b> Node.js, Prisma, PostgreSQL, Supabase, NextAuth<br/>
+<b>3D and Mobile</b> Three.js, GLSL, Flutter, Capacitor, PWA &nbsp;|&nbsp; <b>AI and Tools</b> Gemini, OpenRouter, Python, Figma, Git
 </sub>
 
-<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:7b2ff7,100:ff2bd6&height=3&section=header" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:15110a,100:000000&height=70&section=header&text=SELECTED%20WORK&fontSize=24&fontColor=D4AF37&fontAlignY=50" width="100%" />
+## Featured projects
+
+### SPE ERP Platform
+Multi-tenant ERP and SaaS for the Moroccan pharma, cosmetics and distribution market.
+- Inventory and batches with colour-coded expiry tracking
+- Live GPS field-force tracking, routes and missions
+- Moroccan-compliant accounting, payroll and payslips
+- Role-based portals: admin, manager, warehouse, field agent, delivery, pharmacy, accountant
+- Barcode scanning, PDF invoices, PWA and native Android app
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `NextAuth` `Capacitor`
+
+### Amina Fashion Brand
+Luxury abaya storefront with a video-to-3D hero: a real-time Three.js dress with custom GLSL shaders, GSAP and bloom.
+
+`Next.js` `Three.js` `GLSL` `GSAP` `Supabase`
+
+### Crono Analytics SaaS
+AI analytics platform for Moroccan content creators, with the Zeno AI caption and hashtag generator and a French, Arabic and English interface.
+
+`Next.js` `Supabase` `OpenRouter` `next-intl`
+
+### Amina Academy
+Trilingual e-learning platform with a 125-lesson accounting course, plus English and Social Media Marketing tracks.
+
+`Node.js` `EJS` `Vercel`
+
+### 3D House Walkthrough
+First and third person walkable home in the browser: modelled rooms, hinged doors, animated characters, exterior and pool.
+
+`Three.js` `GLB`
+
+### Nour App and Hairways Salon
+Flutter wellness app with location-aware adhan and an AI companion (Gemini), and a branded responsive website for a real salon.
+
+`Flutter` `Riverpod` `Gemini` &nbsp;|&nbsp; `Responsive` `Branding`
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f0ff,50:7b2ff7,100:ff2bd6&height=3&section=header" width="100%" />
+
+## Stats
+
+<div align="center">
+
+<img height="165" src="https://streak-stats.demolab.com/?user=Shakir788&theme=dark&hide_border=true&background=0D0221&ring=00F0FF&fire=FF2BD6&currStreakLabel=00F0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E9D8FF&dates=9AA0C3" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shakir788&show_icons=true&hide_border=true&bg_color=0d0221&title_color=00f0ff&icon_color=ff2bd6&text_color=ffffff" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shakir788&layout=compact&hide_border=true&bg_color=0d0221&title_color=00f0ff&text_color=ffffff" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shakir788&bg_color=0d0221&color=00f0ff&line=ff2bd6&point=ffffff&area=true&area_color=7b2ff7&hide_border=true" width="100%" />
 
 </div>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-SPE%20ERP%20PLATFORM-D4AF37?style=for-the-badge&labelColor=0a0a0a" />
-
-</div>
-
-An enterprise-grade, multi-tenant ERP and SaaS platform for the Moroccan pharmaceutical, cosmetics and distribution market. It serves pharmacies, warehouses, delivery staff, field agents and sales reps from one system.
-
-- **Inventory and batches** with pharmaceutical expiry tracking and colour-coded status
-- **Field force management** with live GPS tracking, routes and dermo-marketing missions
-- **Accounting** built for Moroccan business rules: journal entries, ledger accounts, payroll and payslips
-- **Role-based portals** for admin, manager, warehouse, field agent, delivery driver, pharmacy and accountant
-- **Barcode scanning**, PDF invoice generation and an AI-assisted finance module
-- **PWA and native Android app** through Capacitor, for teams working in the field
-
-`Next.js` &middot; `TypeScript` &middot; `Prisma` &middot; `PostgreSQL` &middot; `NextAuth` &middot; `Capacitor` &middot; `Vercel`
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/02-AMINA%20FASHION%20BRAND-D4AF37?style=for-the-badge&labelColor=0a0a0a" />
-
-</div>
-
-A luxury abaya and fashion e-commerce storefront. The hero section opens with a video that transitions into a **real-time 3D dress** rendered in Three.js with custom GLSL shaders, GSAP animation and bloom post-processing.
-
-- Cinematic video-to-3D hero transition
-- Multi-language storefront for international customers
-- Admin login and content management through Supabase
-- Fast, elegant, mobile-first interface
-
-`Next.js` &middot; `Three.js` &middot; `GLSL` &middot; `GSAP` &middot; `Supabase`
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/03-CRONO%20ANALYTICS%20SAAS-D4AF37?style=for-the-badge&labelColor=0a0a0a" />
-
-</div>
-
-An AI-powered social media analytics platform for content creators in Morocco, with a fully trilingual interface.
-
-- Creator dashboard with posts and recommendations
-- **Zeno AI**: caption and hashtag generator
-- Onboarding flow and secure per-user data with row-level security
-- French, Arabic and English through next-intl
-
-`Next.js` &middot; `Tailwind CSS` &middot; `Supabase` &middot; `OpenRouter` &middot; `next-intl`
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/04-AMINA%20ACADEMY-D4AF37?style=for-the-badge&labelColor=0a0a0a" />
-
-</div>
-
-An e-learning platform for a Moroccan audience, teaching English, Accounting and Social Media Marketing.
-
-- Fully trilingual curriculum in French, English and Arabic
-- A 125-lesson accounting course structured across 6 phases
-- Goal-based learning paths designed around what the learner wants to achieve
-
-`Node.js` &middot; `EJS` &middot; `Vercel`
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/05-3D%20HOUSE%20WALKTHROUGH-D4AF37?style=for-the-badge&labelColor=0a0a0a" />
-
-</div>
-
-A first-person and third-person 3D home walkthrough running entirely in the browser, with fully modelled rooms, hinged doors, curtains, an outdoor plot and a pool.
-
-- Walkable interiors: living room, kitchen, bedrooms, bathrooms and a hall
-- Animated characters with a first-person and third-person camera toggle
-- Exterior with gates, porch, lawn and a street, designed from a real floor plan
-
-`Three.js` &middot; `GLB Models` &middot; `JavaScript`
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/06-NOUR%20APP-D4AF37?style=for-the-badge&labelColor=0a0a0a" />
-
-</div>
-
-A Flutter wellness app with prayer times that adapt to the user's location anywhere in the world.
-
-- Automatic adhan scheduling using location and timezone detection
-- Quran reader, habit tracker, mood tracker and journal
-- AI companion chat with live voice, powered by Gemini
-
-`Flutter` &middot; `Riverpod` &middot; `SQLite` &middot; `Gemini`
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/07-HAIRWAYS%20SALON-D4AF37?style=for-the-badge&labelColor=0a0a0a" />
-
-</div>
-
-A modern, responsive website for a real salon business, with a service showcase and complete brand identity.
-
-`Responsive` &middot; `Branding` &middot; `UI Design`
-
-<div align="center">
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:15110a,100:000000&height=70&section=header&text=HOW%20I%20WORK&fontSize=24&fontColor=D4AF37&fontAlignY=50" width="100%" />
-
-</div>
-
-**1. Discovery** &nbsp; We define the problem, the users and what success looks like.
-**2. Design** &nbsp; Interface and brand direction are agreed before a single line of production code.
-**3. Build** &nbsp; Clean, scalable code with regular updates you can actually see and test.
-**4. Launch and Support** &nbsp; Deployment, handover and ongoing improvements.
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:15110a,100:000000&height=70&section=header&text=LET'S%20WORK%20TOGETHER&fontSize=24&fontColor=D4AF37&fontAlignY=50" width="100%" />
-
-<sub>Have a project in mind? Let's build something exceptional.</sub>
-
-<br/><br/>
-
-<a href="mailto:salmanim281@gmail.com"><img src="https://img.shields.io/badge/EMAIL-salmanim281@gmail.com-D4AF37?style=for-the-badge&logo=gmail&logoColor=0a0a0a&labelColor=0a0a0a" /></a>
-<a href="https://www.linkedin.com/in/mohammad-shakir-salmani-145a853b0"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-F5E6B3?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=0a0a0a" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,45:15110a,100:3a2c0a&height=140&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c8ff,35:b5179e,70:2d0a5e,100:0d0221&height=130&section=footer" width="100%" />
 
 </div>
