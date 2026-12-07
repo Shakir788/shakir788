@@ -1,95 +1,110 @@
-# 👋 Hi, I'm Shakir Salmani
+<div align="center">
 
-💻 **Full Stack Developer | Next.js | TypeScript | Python**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=220&section=header&text=Mohammad%20Shakir&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Graphic%20Designer&descAlignY=58&descSize=18" width="100%" />
 
-I build powerful digital systems for real businesses — from ERP platforms to brand websites.
-My focus is on creating **fast, scalable, and practical solutions** that help businesses grow.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4FF&center=true&vCenter=true&width=720&lines=I+build+powerful+digital+systems+for+real+businesses;ERP+%26+SaaS+platforms+%7C+Brand+websites;Fast.+Scalable.+Practical." alt="Typing SVG" />
+</a>
+
+<br/>
+
+![Experience](https://img.shields.io/badge/Experience-4%2B%20Years-00D4FF?style=for-the-badge&labelColor=0d1117)
+![Status](https://img.shields.io/badge/Available%20for-Freelance-2ea043?style=for-the-badge&labelColor=0d1117)
+![Stack](https://img.shields.io/badge/Stack-Next.js%20%7C%20TypeScript%20%7C%20Python-7aa2f7?style=for-the-badge&labelColor=0d1117)
+
+</div>
 
 ---
 
-## 🚀 What I Do
+## ⚡ What I Do
 
-* 🏢 Build **ERP & Business Management Systems**
-* 🌐 Develop **Modern Web Applications**
-* 🧠 Create **AI-powered tools**
-* 📈 Design **business-focused digital platforms**
+| | |
+|---|---|
+| 🏢 **ERP & Business Systems** | Role-based, real-time platforms that run daily operations |
+| 🌐 **Modern Web Apps** | Fast, responsive, production-ready Next.js products |
+| 🧠 **AI-Powered Tools** | Practical AI features that solve real problems |
+| 🎨 **Brand & UI/UX Design** | Clean, elegant interfaces with a premium feel |
 
 ---
 
 ## 🛠 Tech Stack
 
-**Frontend**
+<div align="center">
 
-* Next.js
-* React
-* TypeScript
-* Tailwind CSS
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,prisma,postgres,python,flutter,threejs,git,vercel&theme=dark" />
 
-**Backend**
-
-* Node.js
-* Prisma
-* PostgreSQL
-
-**Other Skills**
-
-* Python
-* API Integration
-* System Architecture
-* UI/UX Design
+</div>
 
 ---
 
-## 📂 Featured Projects
+## 🚀 Featured Projects
 
-### 🏢 SPE ERP System
+<table>
+<tr>
+<td width="33%" valign="top">
 
-A full-stack ERP & logistics management platform built with Next.js, Prisma, and PostgreSQL.
+### 🏢 SPE ERP
+Full-stack ERP & logistics platform.
 
-Features:
+`Next.js` `Prisma` `PostgreSQL`
 
-* Role-based access control
-* Live GPS tracking
-* Real-time order & inventory management
-* Admin dashboard
+- Role-based access control
+- Live GPS tracking
+- Real-time orders & inventory
+- Admin dashboard
 
----
+</td>
+<td width="33%" valign="top">
 
-### 👗 Amina Clothing Brand
+### 👗 Amina Brand
+Modern fashion brand website for international customers.
 
-Modern fashion brand website designed for international customers.
+`Next.js` `Multi-language`
 
-Features:
+- Elegant UI design
+- Fast performance
+- Multi-language support
 
-* Multi-language support
-* Fast performance
-* Elegant UI design
+</td>
+<td width="33%" valign="top">
 
----
+### 💇 Hairways Salon
+Stylish website for a real salon business.
 
-### 💇 Hairways Salon Website
+`Responsive` `Branding`
 
-A stylish website built for a real salon business with modern UI.
+- Service showcase
+- Business branding
+- Modern UI
 
-Features:
-
-* Service showcase
-* Business branding
-* Responsive design
+</td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Stats
 
-![Shakir's GitHub stats](https://github-readme-stats.vercel.app/api?username=Shakir788\&show_icons=true\&theme=tokyonight)
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Shakir788&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shakir788&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+
+</div>
 
 ---
 
-## 🌍 Connect With Me
+## 🤝 Let's Work Together
 
-📧 Email: **[salmanim281@gmail.com](mailto:salmanim281@gmail.com)**
-📱 WhatsApp: **+91 78897 09840**
+<div align="center">
 
----
+[![Email](https://img.shields.io/badge/Email-salmanim281%40gmail.com-00D4FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:salmanim281@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://www.linkedin.com/in/mohammad-shakir-salmani-145a853b0)
 
-⭐ *Always building, always learning.*
+<br/>
+
+*Always building, always learning.* ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,30&height=120&section=footer" width="100%" />
+
+</div>
