@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=MOHAMMAD%20SHAKIR&fontSize=62&fontColor=00f0ff&stroke=7b2ff7&strokeWidth=2&animation=twinkling&fontAlignY=38&desc=%E2%9A%A1%20FULL%20STACK%20DEVELOPER%20%C3%97%20GRAPHIC%20DESIGNER%20%E2%9A%A1&descAlignY=60&descSize=17&descColor=ffffff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=MOHAMMAD%20SHAKIR&fontSize=58&fontColor=00f0ff&animation=fadeIn&fontAlignY=40&desc=%E2%9A%A1%20FULL%20STACK%20DEVELOPER%20%C3%97%20GRAPHIC%20DESIGNER%20%E2%9A%A1&descAlignY=62&descSize=16&descColor=ffffff" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=760&height=45&lines=BUILDING+DIGITAL+SYSTEMS+FOR+REAL+BUSINESSES;ERP+%7C+SAAS+%7C+E-COMMERCE+%7C+3D+WEB;FAST.+SCALABLE.+PREMIUM." alt="typing" />
 
